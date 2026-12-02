@@ -54,36 +54,6 @@
     el.classList.add("is-revealed");
   }
 
-  function animate(el, delay) {
-    if (reduceMotion || !canAnimate) {
-      settle(el);
-      return;
-    }
-
-    const variant = el.getAttribute("data-reveal");
-    let from = { opacity: 0, transform: "translateY(22px)" };
-
-    if (variant === "zoom") from = { opacity: 0, transform: "scale(.96)" };
-    else if (variant === "left") from = { opacity: 0, transform: "translateX(-24px)" };
-    else if (variant === "right") from = { opacity: 0, transform: "translateX(24px)" };
-    else if (variant === "fade") from = { opacity: 0, transform: "none" };
-
-    const animation = el.animate(
-      [from, { opacity: 1, transform: "none" }],
-      {
-        duration: 700,
-        delay: delay || 0,
-        easing: "cubic-bezier(.22,.61,.36,1)",
-        fill: "both"
-      }
-    );
-    const finish = () => {
-      settle(el);
-      animation.cancel();
-    };
-    animation.addEventListener("finish", finish, { once: true });
-  }
-
   function revealGroup(group) {
     Array.from(group.children).forEach(settle);
   }
@@ -96,13 +66,11 @@
         visible.forEach((entry, index) => {
           const el = entry.target;
 
-          if (el.hasAttribute("data-reveal")) {
-            const delay = parseFloat(getComputedStyle(el).getPropertyValue("--d")) * 1000 || 0;
-            animate(el, delay);
-          } else {
-            animate(el, Math.min(index * 70, 350));
+          if (!el.hasAttribute("data-reveal") && !el.style.getPropertyValue("--d")) {
+            el.style.setProperty("--d", `${Math.min(index * 70, 350)}ms`);
           }
 
+          settle(el);
           observer.unobserve(el);
         });
       },

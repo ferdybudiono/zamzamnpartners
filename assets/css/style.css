@@ -961,9 +961,22 @@ h2 {
 }
 
 .js [data-reveal],
-.js [data-reveal-group] > * { opacity: 0; }
+.js [data-reveal-group] > * {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity .7s var(--ease), transform .7s var(--ease);
+  transition-delay: var(--d, 0s);
+  will-change: opacity, transform;
+}
+.js [data-reveal="zoom"] { transform: scale(.96); }
+.js [data-reveal="left"] { transform: translateX(-24px); }
+.js [data-reveal="right"] { transform: translateX(24px); }
+.js [data-reveal="fade"] { transform: none; }
 .js [data-reveal].is-revealed,
-.js [data-reveal-group] > .is-revealed { opacity: 1; }
+.js [data-reveal-group] > .is-revealed {
+  opacity: 1;
+  transform: none;
+}
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

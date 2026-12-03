@@ -33,7 +33,7 @@ jasa-hukum.docx               Sumber materi halaman layanan hukum
 - **Email** — `krisma.dwiw123@gmail.com` dan `ranggihaqqi@gmail.com`.
 - **Teks layanan utama** — daftar layanan ada di `index.html`, bagian `<!-- LAYANAN -->`.
 - **Teks layanan hukum** — materi pidana, perdata, dan legalitas usaha ada di `hukum/index.html`.
-- **Foto Fahmi** — saat ini memakai avatar inisial `MF`. Jika foto tersedia, ganti elemen `.person__avatar--initials` di `index.html` serta `.legal-index__avatar` dan `.legal-partner__avatar` di `hukum/index.html` dengan tag `<img>`.
+- **Foto Fahmi** — memakai `assets/img/fahmi.PNG` pada kartu tim di `index.html` serta avatar `.legal-index__avatar` dan `.legal-partner__avatar` di `hukum/index.html`.
 - **Warna & font** — ubah token di bagian `:root` pada `assets/css/style.css`.
 
 ## Fitur
@@ -41,7 +41,7 @@ jasa-hukum.docx               Sumber materi halaman layanan hukum
 - Desain responsif (desktop, tablet, mobile) dengan navigasi menu mobile.
 - Empat kartu layanan: Accounting, Pajak, Business Advisory, dan Hukum.
 - Halaman detail `/hukum/` berisi lingkup hukum pidana, hukum perdata, serta legalitas dan perizinan perusahaan, lengkap dengan profil partner hukum.
-- Tiga partner dengan kontak langsung: Krisna, Ranggi, dan Muhammad Fahmi Abdillah.
+- Tiga partner dengan kontak langsung: Krisna, Ranggi, dan Moch Fahmi Abdillah, S.H.
 - Pratinjau poster layanan dengan lightbox (klik poster / tombol "Lihat poster").
 - Tombol WhatsApp langsung dengan pesan yang sudah terisi sesuai layanan.
 - Animasi reveal bertahap untuk section, kartu, gambar, dan statistik; menghormati pengaturan `prefers-reduced-motion`.

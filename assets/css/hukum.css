@@ -145,6 +145,7 @@
   height: 40px;
   flex: none;
   border-radius: 50%;
+  overflow: hidden;
   border: 1px solid rgba(217, 183, 110, .4);
   background: rgba(217, 183, 110, .08);
   color: var(--gold);
@@ -152,6 +153,8 @@
   font-weight: 600;
   letter-spacing: .05em;
 }
+.legal-index__avatar img { width: 100%; height: 100%; object-fit: cover; }
+.legal-index__avatar--fahmi img { object-position: center 30%; }
 .legal-index__partner small {
   display: block;
   font-size: .55rem;
@@ -167,7 +170,9 @@
   color: rgba(255, 255, 255, .86);
 }
 .legal-index__partner a {
+  display: block;
   font-size: .72rem;
+  line-height: 1.5;
   color: var(--gold-soft);
   transition: color .2s;
 }
@@ -310,6 +315,7 @@
   width: 96px;
   height: 96px;
   border-radius: 50%;
+  overflow: hidden;
   border: 1px solid rgba(217, 183, 110, .45);
   background: rgba(217, 183, 110, .08);
   color: var(--gold);
@@ -317,6 +323,8 @@
   font-weight: 600;
   letter-spacing: .06em;
 }
+.legal-partner__avatar img { width: 100%; height: 100%; object-fit: cover; }
+.legal-partner__avatar--fahmi img { object-position: center 30%; }
 .legal-partner h2 { margin-top: 0; color: #fff; font-size: clamp(1.6rem, 2.6vw, 2.05rem); }
 .legal-partner p:not(.eyebrow) {
   max-width: 56ch;

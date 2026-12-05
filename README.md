@@ -23,14 +23,14 @@ assets/js/main.js             Menu mobile, scroll reveal, lightbox, dan navigasi
 assets/img/logo-mark.png      Emblem logo (latar transparan)
 assets/img/favicon.svg        Ikon browser
 assets/img/team-*.jpg         Foto partner (dipotong dari company profile)
-assets/img/poster-layanan.jpg Poster asli (pratinjau & unduhan)
+assets/img/poster-layanan-fix.jpg Poster layanan (pratinjau & unduhan)
 jasa-hukum.docx               Sumber materi halaman layanan hukum
 ```
 
 ## Konten yang perlu diperbarui
 
-- **Nomor WhatsApp** — cari `wa.me/6285730246438` (Krisna), `wa.me/6285602714041` (Ranggi), dan `wa.me/6281252471869` (Fahmi, partner hukum).
-- **Email** — `krisma.dwiw123@gmail.com` dan `ranggihaqqi@gmail.com`.
+- **Nomor WhatsApp** — cari `wa.me/6285730246438` (Dwi), `wa.me/6285602714041` (Haqqi), dan `wa.me/6281252471869` (Fahmi, partner hukum).
+- **Email** — `cs@zamzamnpartners.web.id`.
 - **Teks layanan utama** — daftar layanan ada di `index.html`, bagian `<!-- LAYANAN -->`.
 - **Teks layanan hukum** — materi pidana, perdata, dan legalitas usaha ada di `hukum/index.html`.
 - **Foto Fahmi** — memakai `assets/img/fahmi.PNG` pada kartu tim di `index.html` serta avatar `.legal-index__avatar` dan `.legal-partner__avatar` di `hukum/index.html`.
@@ -41,7 +41,7 @@ jasa-hukum.docx               Sumber materi halaman layanan hukum
 - Desain responsif (desktop, tablet, mobile) dengan navigasi menu mobile.
 - Empat kartu layanan: Accounting, Pajak, Business Advisory, dan Hukum.
 - Halaman detail `/hukum/` berisi lingkup hukum pidana, hukum perdata, serta legalitas dan perizinan perusahaan, lengkap dengan profil partner hukum.
-- Tiga partner dengan kontak langsung: Krisna, Ranggi, dan Moch Fahmi Abdillah, S.H.
+- Tiga partner dengan kontak langsung: Dwi, Haqqi, dan Moch Fahmi Abdillah, S.H.
 - Pratinjau poster layanan dengan lightbox (klik poster / tombol "Lihat poster").
 - Tombol WhatsApp langsung dengan pesan yang sudah terisi sesuai layanan.
 - Animasi reveal bertahap untuk section, kartu, gambar, dan statistik; menghormati pengaturan `prefers-reduced-motion`.
